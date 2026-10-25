@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biciclismo C.D. | Club Deportivo de Ciclismo de Montaña</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="Sitio web oficial de Biciclismo C.D. - Club Deportivo de Ciclismo de Montaña. Rutas BTT, carreras, calendario de eventos, plantilla de corredores y patrocinadores.">
+  <meta name="keywords"
+    content="Biciclismo C.D., ciclismo de montaña, MTB, BTT, club ciclista, rutas MTB, enduro, cross country, maraton BTT, trialeras">
+  <meta name="author" content="Biciclismo C.D.">
+
+  <!-- Open Graph / Facebook / WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Biciclismo C.D. | Club Deportivo de Ciclismo de Montaña">
+  <meta property="og:description"
+    content="Adrenalina, compañerismo y rutas extremas. Conoce al equipo Biciclismo C.D. y únete a nuestras salidas de montaña.">
+  <meta property="og:image" content="imagenes/logobiciclismo.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="imagenes/biciclismo.png">
+
+  <!-- FontAwesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- Fixed Watermark Logo Background Across Entire Site -->
+  <div class="site-watermark" aria-hidden="true"></div>
+
+  <!-- ==========================================================================
+       Header / Navigation Bar
+       ========================================================================== -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="#inicio" class="logo-brand" id="brand-logo-link">
+        <img src="imagenes/logobiciclismo.png" alt="Biciclismo C.D. Logo" id="header-logo-img">
+        <div class="brand-text">BICICLISMO <span>C.D.</span></div>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#inicio" class="nav-link active" id="nav-home">Inicio</a></li>
+          <li><a href="#sobre-nosotros" class="nav-link" id="nav-about">El Club</a></li>
+          <li><a href="#equipo" class="nav-link" id="nav-team">Equipación 360°</a></li>
+          <li><a href="#galeria" class="nav-link" id="nav-gallery">Galería</a></li>
+          <li><a href="#patrocinadores" class="nav-link" id="nav-sponsors">Patrocinadores</a></li>
+          <li><a href="#unete" class="btn btn-primary btn-sm" id="nav-cta">Únete al Club</a></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-toggle" aria-label="Abrir menú" id="mobile-menu-btn">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       Hero Section
+       ========================================================================== -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg"></div>
+    <div class="hero-glow-1"></div>
+    <div class="hero-glow-2"></div>
+
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fa-solid fa-mountain"></i>
+          <span>Club Deportivo Oficial</span>
+        </div>
+
+        <h1 class="hero-title">
+          CONQUISTA CADA SENDERO, <span>DESAFÍA TUS LÍMITES</span>
+        </h1>
+
+        <p class="hero-description">
+          Biciclismo C.D. es pasión pura por el ciclismo de montaña. Adrenalina en trialeras, espíritu de superación y
+          el mejor equipo para rodar sin fronteras.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#unete" class="btn btn-primary" id="hero-btn-join">
+            <i class="fa-solid fa-user-plus"></i> Únete al Equipo
+          </a>
+          <a href="#equipo" class="btn btn-secondary" id="hero-btn-routes">
+            <i class="fa-solid fa-shirt"></i> Ver Equipación 360°
+          </a>
+        </div>
+
+
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-video-card" id="hero-video-card">
+          <div class="hero-video-wrapper">
+            <video id="hero-logo-video" class="hero-video-element" autoplay loop muted playsinline
+              poster="imagenes/logobiciclismo.png">
+              <source src="imagenes/videologo.mp4" type="video/mp4">
+              Tu navegador no soporta reproducción de vídeo HTML5.
+            </video>
+          </div>
+
+          <div class="hero-card-badge">
+            <i class="fa-solid fa-shield-halved"></i>
+            <div class="hero-card-badge-info">
+              <h4>BICICLISMO C.D.</h4>
+              <p>Pasión MTB • Identidad Oficial & Rendimiento</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       About Us / El Club
+       ========================================================================== -->
+  <section class="about" id="sobre-nosotros">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-tag"><i class="fa-solid fa-compass"></i> Nuestra Esencia</div>
+        <h2 class="section-title">Más que un Club, una <span class="highlight">Familia </span></h2>
+        <p class="section-subtitle mx-auto">
+          Fundado con la misión de promover el ciclismo de en todas sus disciplinas, aunando la exigencia
+          deportiva de la competición con el respeto por la naturaleza.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-person-biking"></i></div>
+          <h3 class="feature-title">Rutas</h3>
+          <p class="feature-desc">
+            Organizamos salidas semanales adaptadas a diferentes niveles técnicos, explorando la Sierra, pistas
+            forestales y descensos técnicos.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-trophy"></i></div>
+          <h3 class="feature-title">Equipo de Competición</h3>
+          <p class="feature-desc">
+            Representamos a Biciclismo C.D. en los Open y Maratones regionales de BTT, alcanzando puestos de honor en
+            múltiples categorías.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-handshake-angle"></i></div>
+          <h3 class="feature-title">Compañerismo y Valores</h3>
+          <p class="feature-desc">
+            Rodamos juntos y llegamos juntos. El apoyo mutuo en cada subida exigente y la seguridad de cada integrante
+            es nuestra máxima prioridad.
+          </p>
+        </div>
+      </div>
+
+      <!-- Disciplines Strip -->
+      <div class="disciplines-bar">
+        <div class="discipline-item">
+          <i class="fa-solid fa-stopwatch"></i>
+          <div>
+            <h4>XC Cross Country</h4>
+            <p>Velocidad y técnica en circuito</p>
+          </div>
+        </div>
+        <div class="discipline-item">
+          <i class="fa-solid fa-road"></i>
+          <div>
+            <h4>Ciclismo de Carretera</h4>
+            <p>Velocidad y kilómetros en asfalto</p>
+          </div>
+        </div>
+        <div class="discipline-item">
+          <i class="fa-solid fa-mountain-city"></i>
+          <div>
+            <h4>Maratón BTT</h4>
+            <p>Resistencia en gran fondo</p>
+          </div>
+        </div>
+        <div class="discipline-item">
+          <i class="fa-solid fa-bicycle"></i>
+          <div>
+            <h4>Cicloturismo MTB</h4>
+            <p>Rutas recreativas de fin de semana</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Official Kit 360° Showcase / Equipación Oficial
+       ========================================================================== -->
+  <section class="kit-showcase" id="equipo">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-tag"><i class="fa-solid fa-shirt"></i> Identidad en Ruta</div>
+        <h2 class="section-title">Equipación Oficial <span class="highlight">Giro 360°</span></h2>
+        <p class="section-subtitle mx-auto">
+          Explora cada detalle del nuevo maillot oficial de Biciclismo C.D. en 360 grados. Gíralo con el ratón o el
+          dedo para inspeccionar el diseño frontal, espalda y patrocinadores.
+        </p>
+      </div>
+
+      <div class="kit-grid">
+        <!-- Interactive 360° 3D Turntable Stage -->
+        <div class="kit-stage-card">
+          <div class="kit-stage-header">
+            <div class="kit-badge-360">
+              <i class="fa-solid fa-arrows-spin fa-spin"></i>
+              <span>VISOR 3D INTERACTIVO 360°</span>
+            </div>
+            <div class="kit-angle-readout" id="kit-angle-readout">0° • FRONTAL</div>
+          </div>
+
+          <!-- 3D WebGL Viewport -->
+          <div class="kit-viewport" id="kit-viewport" aria-label="Visor 3D WebGL de 360 grados de la equipación oficial">
+            <div class="kit-ambient-glow"></div>
+
+            <!-- Real-Time 3D WebGL Canvas (Three.js Sculpted 3D Jersey Mesh) -->
+            <canvas id="kit-webgl-canvas" class="kit-webgl-canvas"></canvas>
+
+            <!-- Fallback 2D Turntable (hidden when WebGL is active) -->
+            <div class="kit-turntable" id="kit-turntable" style="display:none;">
+              <div class="kit-face kit-face-front">
+                <img src="imagenes/equipacion-frontal.png" alt="Maillot Oficial Biciclismo C.D. - Vista Frontal"
+                  draggable="false">
+              </div>
+              <div class="kit-face kit-face-back">
+                <img src="imagenes/equipacion-espalda.png" alt="Maillot Oficial Biciclismo C.D. - Vista Espalda"
+                  draggable="false">
+              </div>
+            </div>
+
+            <!-- Optional 3/4 Perspective Overlay View -->
+            <div class="kit-perspective-view" id="kit-perspective-view" aria-hidden="true">
+              <img id="kit-perspective-img" src="imagenes/equipacion-3d-frontal.png"
+                alt="Vista 3/4 Maillot Biciclismo C.D." draggable="false">
+            </div>
+
+            <!-- Glowing 360° Pedestal Ring -->
+            <div class="kit-pedestal">
+              <div class="pedestal-ring"></div>
+              <div class="pedestal-arrows">
+                <i class="fa-solid fa-chevron-left"></i>
+                <span>ARRASTRA PARA GIRAR EL MODELO 3D 360°</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Rotation Slider & Controls -->
+          <div class="kit-controls">
+            <div class="kit-slider-row">
+              <span class="slider-edge-label">0°</span>
+              <input type="range" id="kit-rotation-slider" class="kit-slider" min="0" max="360" value="0"
+                aria-label="Ángulo de rotación de la equipación">
+              <span class="slider-edge-label">360°</span>
+            </div>
+
+            <div class="kit-view-buttons">
+              <button type="button" class="kit-btn active" id="kit-btn-auto" title="Activar/Pausar giro automático 360°">
+                <i class="fa-solid fa-rotate"></i> Giro 360° Auto
+              </button>
+              <button type="button" class="kit-btn" data-angle="0">
+                Frontal (0°)
+              </button>
+              <button type="button" class="kit-btn" data-angle="90">
+                Perfil 3D (90°)
+              </button>
+              <button type="button" class="kit-btn" data-angle="180">
+                Espalda (180°)
+              </button>
+              <button type="button" class="kit-btn" data-angle="40">
+                3/4 Frontal
+              </button>
+              <button type="button" class="kit-btn" data-angle="220">
+                3/4 Espalda
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kit Specifications & Side Previews -->
+        <div class="kit-info-col">
+          <div class="kit-spec-card">
+            <div class="kit-brand-tag">DISEÑO OFICIAL ULEVEL • TEMPORADA 2026</div>
+            <h3>Maillot Técnico Pro Carbon &amp; Racing Orange</h3>
+            <p class="kit-spec-lead">
+              Diseñado para ofrecer el máximo rendimiento aerodinámico y confort térmico tanto en maratones BTT de alta
+              exigencia como en salidas de carretera.
+            </p>
+
+            <div class="kit-features-list">
+              <div class="kit-feature-item">
+                <div class="kit-feature-icon"><i class="fa-solid fa-wind"></i></div>
+                <div>
+                  <h4>Tejido Microperforado Transpirable</h4>
+                  <p>Paneles laterales de malla técnica de secado ultrarrápido y evacuación óptima del sudor.</p>
+                </div>
+              </div>
+
+              <div class="kit-feature-item">
+                <div class="kit-feature-icon"><i class="fa-solid fa-maximize"></i></div>
+                <div>
+                  <h4>Ajuste Anatómico &amp; Banda Antideslizante</h4>
+                  <p>Mangas con corte láser aerodinámico y cintura con grip de silicona ULEVEL para ajuste perfecto.</p>
+                </div>
+              </div>
+
+              <div class="kit-feature-item">
+                <div class="kit-feature-icon"><i class="fa-solid fa-layer-group"></i></div>
+                <div>
+                  <h4>Triple Bolsillo Trasero Reforzado</h4>
+                  <p>Capacidad ergonómica en zona lumbar para nutrición, herramientas y cortavientos.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Miniature 3/4 Lateral Views + Full Sheet Lightbox Trigger -->
+            <div class="kit-mini-gallery">
+              <div class="kit-mini-thumb" data-perspective-trigger="imagenes/equipacion-3d-frontal.png"
+                data-label="PERFIL 3/4 FRONTAL">
+                <img src="imagenes/equipacion-3d-frontal.png" alt="Vista lateral frontal equipación">
+                <span>Perfil Frontal</span>
+              </div>
+              <div class="kit-mini-thumb" data-perspective-trigger="imagenes/equipacion-3d-espalda.png"
+                data-label="PERFIL 3/4 ESPALDA">
+                <img src="imagenes/equipacion-3d-espalda.png" alt="Vista lateral trasera equipación">
+                <span>Perfil Espalda</span>
+              </div>
+              <div class="kit-mini-thumb kit-sheet-trigger" id="kit-open-sheet-btn"
+                data-img="imagenes/equipacion1.jpg"
+                data-title="Lámina Oficial de Diseño — Equipación Biciclismo C.D."
+                data-caption="Ficha técnica completa con vistas frontal, trasera y perfiles 3D del maillot oficial Biciclismo C.D.">
+                <img src="imagenes/equipacion1.jpg" alt="Lámina completa de la equipación">
+                <span><i class="fa-solid fa-magnifying-glass-plus"></i> Ver Lámina HD</span>
+              </div>
+            </div>
+
+            <div class="kit-cta-row">
+              <a href="#unete" class="btn btn-primary">
+                <i class="fa-solid fa-bag-shopping"></i> Solicitar Mi Equipación
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Gallery Section
+       ========================================================================== -->
+  <section class="gallery" id="galeria">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-tag"><i class="fa-solid fa-camera"></i> Fotogalería</div>
+        <h2 class="section-title">Imágenes de <span class="highlight">Acción BTT</span></h2>
+        <p class="section-subtitle mx-auto">
+          Capturas de nuestras salidas, competiciones y senderos sobre dos ruedas. Haz clic para ampliar.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+
+        <div class="gallery-item" data-title="Equipo Biciclismo C.D. en Sierra de Cazorla"
+          data-caption="Integrantes del equipo Biciclismo C.D. posando juntos en meta con sus medallas finisher.">
+          <img src="imagenes/corredores/484401662_667388892485603_3321603796165107108_n.jpg"
+            alt="Equipo Biciclismo C.D. en Sierra de Cazorla" loading="lazy">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Equipo en Sierra de Cazorla</h4>
+            <span class="gallery-caption">Compañerismo y medallas finisher</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-title="Dúo de Competición Biciclismo C.D."
+          data-caption="Corredores del club (dorsales 21A y 21B) preparados antes de tomar la salida oficial.">
+          <img src="imagenes/corredores/478507953_645457058012120_3629523091837681558_n.jpg"
+            alt="Pareja de corredores Biciclismo C.D." loading="lazy">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Listos para la Salida</h4>
+            <span class="gallery-caption">Competición por parejas BTT</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-title="Ascenso Técnico en Competición"
+          data-caption="Máxima entrega del dorsal 320 de Biciclismo C.D. en plena subida de tierra entre pinares.">
+          <img src="imagenes/corredores/481347943_653223083902184_672084586891979581_n.jpg"
+            alt="Corredor Biciclismo C.D. dorsal 320 en subida" loading="lazy">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Exigencia en Sendero</h4>
+            <span class="gallery-caption">Dorsal 320 en tramo técnico</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-title="Velocidad Pura en Dehesa"
+          data-caption="Barrido de velocidad de nuestro corredor rodando al límite por sendero natural.">
+          <img src="imagenes/corredores/470631946_622036543674946_9055383306214819272_n.jpg"
+            alt="Corredor Biciclismo C.D. a alta velocidad" loading="lazy">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Velocidad entre Encinas</h4>
+            <span class="gallery-caption">Ritmo de carrera XCM</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-title="Finisher con Medalla Oficial"
+          data-caption="Orgullo y satisfacción en meta luciendo los colores de Biciclismo C.D. tras completar la prueba.">
+          <img src="imagenes/corredores/471385711_623640433514557_1630402656835755451_n.jpg"
+            alt="Corredor Biciclismo C.D. con medalla en meta" loading="lazy">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Objetivo Cumplido</h4>
+            <span class="gallery-caption">Medalla finisher en meta</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-title="Diputación Córdoba XCM Series"
+          data-caption="Nuestro corredor (dorsal 52) representando a Biciclismo C.D. en el circuito provincial XCM Series.">
+          <img src="imagenes/corredores/482003733_662039993020493_5940155463175591254_n.jpg"
+            alt="Corredor Biciclismo C.D. dorsal 52" loading="lazy">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Circuito XCM Series</h4>
+            <span class="gallery-caption">Dorsal 52 • Biciclismo C.D.</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-title="Rodando en Grupo de Cabeza"
+          data-caption="Presencia de Biciclismo C.D. (dorsal 61) peleando las posiciones delanteras en tramo rápido.">
+          <img src="imagenes/corredores/481102474_653237027234123_3006145993082174349_n.jpg"
+            alt="Pelotón en carrera con corredor Biciclismo C.D." loading="lazy">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">En Cabeza de Carrera</h4>
+            <span class="gallery-caption">Dorsal 61 en pelotón delantero</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-title="Ataque en Pista — Circuito Provincial"
+          data-caption="Esfuerzo de pie sobre los pedales en el Circuito Provincial Diputación de Córdoba XCM Series.">
+          <img src="imagenes/corredores/484049556_666776849213474_8644271404189020767_n.jpg"
+            alt="Esfuerzo en subida Circuito Provincial XCM" loading="lazy">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Potencia en Ascenso</h4>
+            <span class="gallery-caption">Circuito Provincial XCM Series</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-title="Pasión y Buen Ambiente en Ruta"
+          data-caption="Disfrutando de cada kilómetro de montaña con la equipación oficial del club.">
+          <img src="imagenes/corredores/480655706_657039356853890_4502978290402833504_n.jpg"
+            alt="Corredor Biciclismo C.D. pulgar arriba en ruta" loading="lazy">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Actitud Biciclismo C.D.</h4>
+            <span class="gallery-caption">Disfrutando de la montaña</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-title="Saludo en Pleno Sendero (Dorsal 41)"
+          data-caption="Corredor de Biciclismo C.D. (dorsal 41) a su paso por el tramo de bosque.">
+          <img src="imagenes/corredores/481052262_657039340187225_8227035439441979961_n.jpg"
+            alt="Corredor Biciclismo C.D. dorsal 41 saludando" loading="lazy">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Espíritu de Competición</h4>
+            <span class="gallery-caption">Dorsal 41 en ruta forestal</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-title="Concentración y Técnica (Dorsal 43)"
+          data-caption="Trazando con precisión por pista pedregosa con los colores de Biciclismo C.D.">
+          <img src="imagenes/corredores/481056163_657039230187236_4147445129222536652_n.jpg"
+            alt="Corredor Biciclismo C.D. dorsal 43" loading="lazy">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title">Foco en el Camino</h4>
+            <span class="gallery-caption">Dorsal 43 en tramo de tierra</span>
+          </div>
+        </div>
+
+        <!-- Official Kit Design Sheet in Gallery -->
+        <div class="gallery-item" data-title="Equipación Oficial Biciclismo C.D. 2026"
+          data-caption="Diseño técnico oficial ULEVEL con vistas de 360° (frontal, espalda y perfiles 3D) y patrocinadores oficiales.">
+          <img src="imagenes/equipacion1.jpg" alt="Equipación Oficial Biciclismo C.D.">
+          <div class="gallery-overlay">
+            <h4 class="gallery-title"><i class="fa-solid fa-shirt"></i> Equipación Oficial 2026</h4>
+            <span class="gallery-caption">Ver Ficha de Diseño en Alta Resolución</span>
+          </div>
+        </div>
+
+        <!-- Featured Logo Video in Gallery -->
+        <div class="gallery-item gallery-video-item" data-video="imagenes/videologo.mp4"
+          data-title="Vídeo Oficial — Identidad Biciclismo C.D."
+          data-caption="Presentación cinemática del escudo oficial y lema del club Biciclismo C.D. en alta definición (1080p).">
+          <div class="gallery-video-thumb">
+            <video muted loop playsinline class="thumb-preview-video" poster="imagenes/logobiciclismo.png">
+              <source src="imagenes/videologo.mp4" type="video/mp4">
+            </video>
+            <div class="gallery-play-badge">
+              <i class="fa-solid fa-play"></i>
+            </div>
+          </div>
+          <div class="gallery-overlay">
+            <h4 class="gallery-title"><i class="fa-solid fa-circle-play"></i> Vídeo Oficial del Club</h4>
+            <span class="gallery-caption">Ver en HD con Sonido</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Sponsors Section (Patrocinadores)
+       ========================================================================== -->
+  <section class="sponsors" id="patrocinadores">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-tag"><i class="fa-solid fa-handshake"></i> Apoyo Fundamental</div>
+        <h2 class="section-title">Nuestros <span class="highlight">Patrocinadores</span></h2>
+        <p class="section-subtitle mx-auto">
+          Agradecemos a las empresas y marcas que confían en Biciclismo C.D. y hacen posible nuestro proyecto deportivo.
+        </p>
+      </div>
+
+      <!-- Grid displaying actual sponsor logos provided in folder imagenes/Patrocinadores/ -->
+      <div class="sponsors-grid">
+
+        <div class="sponsor-card" title="Valmopsur / Valrental">
+          <img src="imagenes/Patrocinadores/Logos-Valmopsur-Valrental.jpg" alt="Patrocinador Valmopsur Valrental">
+        </div>
+
+        <div class="sponsor-card" title="Construcciones Calero">
+          <img src="imagenes/Patrocinadores/calero.jpg" alt="Patrocinador Calero">
+        </div>
+
+        <div class="sponsor-card" title="Cocina 33">
+          <img src="imagenes/Patrocinadores/cocina33.jpeg" alt="Patrocinador Cocina 33">
+        </div>
+
+        <div class="sponsor-card" title="Guerrero">
+          <img src="imagenes/Patrocinadores/guerrero.jpg" alt="Patrocinador Guerrero">
+        </div>
+
+        <div class="sponsor-card" title="Colaborador Oficial">
+          <img src="imagenes/Patrocinadores/WhatsApp Image 2023-02-23 at 21.49.49.jpeg" alt="Colaborador Biciclismo">
+        </div>
+
+      </div>
+
+      <!-- Infinite Rolling Marquee -->
+      <div class="marquee-container">
+        <div class="marquee-content">
+          <div class="marquee-item"><i class="fa-solid fa-star"></i> Valmopsur Valrental</div>
+          <div class="marquee-item"><i class="fa-solid fa-star"></i> Calero Construcciones</div>
+          <div class="marquee-item"><i class="fa-solid fa-star"></i> Cocina 33</div>
+          <div class="marquee-item"><i class="fa-solid fa-star"></i> Guerrero MTB</div>
+          <div class="marquee-item"><i class="fa-solid fa-star"></i> Biciclismo C.D. 2026</div>
+          <div class="marquee-item"><i class="fa-solid fa-star"></i> Valmopsur Valrental</div>
+          <div class="marquee-item"><i class="fa-solid fa-star"></i> Calero Construcciones</div>
+          <div class="marquee-item"><i class="fa-solid fa-star"></i> Cocina 33</div>
+          <div class="marquee-item"><i class="fa-solid fa-star"></i> Guerrero MTB</div>
+          <div class="marquee-item"><i class="fa-solid fa-star"></i> Biciclismo C.D. 2026</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Join Us / Contact Section
+       ========================================================================== -->
+  <section class="contact" id="unete">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-tag"><i class="fa-solid fa-id-card"></i> HAZTE SOCIO</div>
+        <h2 class="section-title">Únete a <span class="highlight">Biciclismo C.D.</span></h2>
+        <p class="section-subtitle mx-auto">
+          ¿Quieres rodar con nosotros, equiparte con los colores oficiales o competir en el equipo? Rellena el
+          formulario y nos pondremos en contacto contigo.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Info Card -->
+        <div class="contact-info-card">
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+            <div class="info-text">
+              <h4>Sede del Club</h4>
+              <p>Punto de encuentro habitual en Plaza de la Montaña / Sede Social Biciclismo C.D.</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="info-text">
+              <h4>Correo Electrónico</h4>
+              <p>contacto@biciclismocd.com</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+            <div class="info-text">
+              <h4>Horarios de Salida</h4>
+              <p>Sábados y Domingos a las 8:30 AM (Verano) / 9:00 AM (Invierno)</p>
+            </div>
+          </div>
+
+          <div class="social-box">
+            <h4>Síguenos en Redes Sociales</h4>
+            <div class="social-links">
+              <a href="#" class="social-link" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.strava.com/clubs/biciclismo" target="_blank" rel="noopener" class="social-link"
+                title="Strava Club Biciclismo C.D."><i class="fa-brands fa-strava"></i></a>
+              <a href="#" class="social-link" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" class="social-link" title="Wikiloc"><i class="fa-solid fa-map"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form Box -->
+        <div class="contact-form-box">
+          <div class="alert-success" id="form-success">
+            <i class="fa-solid fa-circle-check"></i> ¡Solicitud enviada correctamente! Te responderemos muy pronto.
+          </div>
+
+          <form id="join-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre y Apellidos</label>
+                <input type="text" id="nombre" class="form-control" placeholder="Tu nombre completo" required>
+              </div>
+              <div class="form-group">
+                <label for="telefono">Teléfono de Contacto</label>
+                <input type="tel" id="telefono" class="form-control" placeholder="Ej. 612 345 678" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" class="form-control" placeholder="tu@email.com" required>
+              </div>
+              <div class="form-group">
+                <label for="nivel">Nivel en Ciclismo BTT</label>
+                <select id="nivel" class="form-control" required>
+                  <option value="" disabled selected>Selecciona tu nivel</option>
+                  <option value="iniciacion">Iniciación / Recreativo</option>
+                  <option value="intermedio">Intermedio (Rutas 40-50 km)</option>
+                  <option value="avanzado">Avanzado (Técnico / Gran Fondo)</option>
+                  <option value="competicion">Competición Federada</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">¿Qué te gustaría consultar o aportar al club?</label>
+              <textarea id="mensaje" class="form-control"
+                placeholder="Escribe aquí tu mensaje o dudas sobre la equipación, salidas o licencias..."
+                required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;" id="submit-btn">
+              <i class="fa-solid fa-paper-plane"></i> Enviar Solicitud de Inscripción
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Footer
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="logo-brand">
+            <img src="imagenes/logobiciclismo.png" alt="Logo Biciclismo C.D.">
+            <div class="brand-text">BICICLISMO <span>C.D.</span></div>
+          </a>
+          <p>
+            Club Deportivo dedicado a la pasión del ciclismo de montaña, entrenamiento, competición y rutas por la
+            naturaleza.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Navegación</h4>
+          <div class="footer-links">
+            <a href="#inicio">Inicio</a>
+            <a href="#sobre-nosotros">El Club</a>
+            <a href="#equipo">Equipación Oficial 360°</a>
+            <a href="#galeria">Fotogalería</a>
+            <a href="#patrocinadores">Patrocinadores</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Disciplinas</h4>
+          <div class="footer-links">
+            <a href="#">Cross Country (XC)</a>
+            <a href="#">Ciclismo de Carretera</a>
+            <a href="#">Maratón BTT (XCM)</a>
+            <a href="#">Rutas Cicloturistas</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Comunidad Strava</h4>
+          <p style="font-size:0.875rem; color:var(--text-secondary); margin-bottom:1rem;">
+            Únete a nuestro club oficial en Strava para seguir los segmentos y kilómetros del equipo.
+          </p>
+          <a href="https://www.strava.com/clubs/biciclismo" target="_blank" rel="noopener"
+            class="btn btn-secondary btn-sm"><i class="fa-brands fa-strava"></i> Strava Club</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Biciclismo C.D. — Todos los derechos reservados.</div>
+        <div>Creado por <a href="https://www.multiversoia.com" target="_blank" rel="noopener"
+            style="color:var(--accent-yellow); font-weight:700; text-decoration:underline;">Multiverso IA</a>
+          (www.multiversoia.com)</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="gallery-modal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <img id="modal-img" class="modal-img" src="" alt="Vista ampliada">
+      <video id="modal-video" class="modal-video" controls playsinline></video>
+      <div class="modal-caption-box">
+        <h4 id="modal-title"></h4>
+        <p id="modal-caption"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Three.js 3D Engine & 3D Kit Volumetric Data -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/kit3d-data.js"></script>
+  <!-- JavaScript Main Logic -->
+  <script src="js/main.js"></script>
+</body>
+
+</html>
