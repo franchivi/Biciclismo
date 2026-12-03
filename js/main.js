@@ -537,28 +537,29 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Open full HD design sheet in modal
-    if (kitOpenSheetBtn) {
-      kitOpenSheetBtn.addEventListener('click', () => {
-        const modalEl = document.getElementById('gallery-modal');
-        const modalImgEl = document.getElementById('modal-img');
-        const modalVideoEl = document.getElementById('modal-video');
-        const modalTitleEl = document.getElementById('modal-title');
-        const modalCaptionEl = document.getElementById('modal-caption');
-        if (!modalEl || !modalImgEl) return;
+  }
 
-        if (modalVideoEl) {
-          modalVideoEl.pause();
-          modalVideoEl.style.display = 'none';
-          modalVideoEl.src = '';
-        }
-        modalImgEl.style.display = 'block';
-        modalImgEl.src = kitOpenSheetBtn.getAttribute('data-img') || 'imagenes/equipacion1.jpg';
-        if (modalTitleEl) modalTitleEl.innerText = kitOpenSheetBtn.getAttribute('data-title') || 'Equipación Oficial';
-        if (modalCaptionEl) modalCaptionEl.innerText = kitOpenSheetBtn.getAttribute('data-caption') || '';
-        modalEl.classList.add('active');
-        document.body.style.overflow = 'hidden';
-      });
-    }
+  if (kitOpenSheetBtn) {
+    kitOpenSheetBtn.addEventListener('click', () => {
+      const modalEl = document.getElementById('gallery-modal');
+      const modalImgEl = document.getElementById('modal-img');
+      const modalVideoEl = document.getElementById('modal-video');
+      const modalTitleEl = document.getElementById('modal-title');
+      const modalCaptionEl = document.getElementById('modal-caption');
+      if (!modalEl || !modalImgEl) return;
+
+      if (modalVideoEl) {
+        modalVideoEl.pause();
+        modalVideoEl.style.display = 'none';
+        modalVideoEl.src = '';
+      }
+      modalImgEl.style.display = 'block';
+      modalImgEl.src = kitOpenSheetBtn.getAttribute('data-img') || 'imagenes/equipacion1.jpg';
+      if (modalTitleEl) modalTitleEl.innerText = kitOpenSheetBtn.getAttribute('data-title') || 'Equipación Oficial';
+      if (modalCaptionEl) modalCaptionEl.innerText = kitOpenSheetBtn.getAttribute('data-caption') || '';
+      modalEl.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    });
   }
 
   // 6. Gallery Lightbox Modal (Images & Video support)

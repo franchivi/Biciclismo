@@ -212,81 +212,22 @@
       </div>
 
       <div class="kit-grid">
-        <!-- Interactive 360° 3D Turntable Stage -->
+        <!-- 3D Turnaround Video Stage -->
         <div class="kit-stage-card">
           <div class="kit-stage-header">
             <div class="kit-badge-360">
               <i class="fa-solid fa-arrows-spin fa-spin"></i>
-              <span>VISOR 3D INTERACTIVO 360°</span>
+              <span>VISTA 3D 360°</span>
             </div>
-            <div class="kit-angle-readout" id="kit-angle-readout">0° • FRONTAL</div>
+            <div class="kit-angle-readout">EQUIPACIÓN OFICIAL 2026</div>
           </div>
 
-          <!-- 3D WebGL Viewport -->
-          <div class="kit-viewport" id="kit-viewport" aria-label="Visor 3D WebGL de 360 grados de la equipación oficial">
-            <div class="kit-ambient-glow"></div>
-
-            <!-- Real-Time 3D WebGL Canvas (Three.js Sculpted 3D Jersey Mesh) -->
-            <canvas id="kit-webgl-canvas" class="kit-webgl-canvas"></canvas>
-
-            <!-- Fallback 2D Turntable (hidden when WebGL is active) -->
-            <div class="kit-turntable" id="kit-turntable" style="display:none;">
-              <div class="kit-face kit-face-front">
-                <img src="imagenes/equipacion-frontal.png" alt="Maillot Oficial Biciclismo C.D. - Vista Frontal"
-                  draggable="false">
-              </div>
-              <div class="kit-face kit-face-back">
-                <img src="imagenes/equipacion-espalda.png" alt="Maillot Oficial Biciclismo C.D. - Vista Espalda"
-                  draggable="false">
-              </div>
-            </div>
-
-            <!-- Optional 3/4 Perspective Overlay View -->
-            <div class="kit-perspective-view" id="kit-perspective-view" aria-hidden="true">
-              <img id="kit-perspective-img" src="imagenes/equipacion-3d-frontal.png"
-                alt="Vista 3/4 Maillot Biciclismo C.D." draggable="false">
-            </div>
-
-            <!-- Glowing 360° Pedestal Ring -->
-            <div class="kit-pedestal">
-              <div class="pedestal-ring"></div>
-              <div class="pedestal-arrows">
-                <i class="fa-solid fa-chevron-left"></i>
-                <span>ARRASTRA PARA GIRAR EL MODELO 3D 360°</span>
-                <i class="fa-solid fa-chevron-right"></i>
-              </div>
-            </div>
-          </div>
-
-          <!-- Interactive Rotation Slider & Controls -->
-          <div class="kit-controls">
-            <div class="kit-slider-row">
-              <span class="slider-edge-label">0°</span>
-              <input type="range" id="kit-rotation-slider" class="kit-slider" min="0" max="360" value="0"
-                aria-label="Ángulo de rotación de la equipación">
-              <span class="slider-edge-label">360°</span>
-            </div>
-
-            <div class="kit-view-buttons">
-              <button type="button" class="kit-btn active" id="kit-btn-auto" title="Activar/Pausar giro automático 360°">
-                <i class="fa-solid fa-rotate"></i> Giro 360° Auto
-              </button>
-              <button type="button" class="kit-btn" data-angle="0">
-                Frontal (0°)
-              </button>
-              <button type="button" class="kit-btn" data-angle="90">
-                Perfil 3D (90°)
-              </button>
-              <button type="button" class="kit-btn" data-angle="180">
-                Espalda (180°)
-              </button>
-              <button type="button" class="kit-btn" data-angle="40">
-                3/4 Frontal
-              </button>
-              <button type="button" class="kit-btn" data-angle="220">
-                3/4 Espalda
-              </button>
-            </div>
+          <div class="kit-video-wrapper">
+            <video class="kit-video-element" autoplay loop muted playsinline controls
+              poster="imagenes/equipacion-3d-frontal.png">
+              <source src="imagenes/equipacion-3d.mp4" type="video/mp4">
+              Tu navegador no soporta reproducción de vídeo HTML5.
+            </video>
           </div>
         </div>
 
@@ -328,13 +269,15 @@
 
             <!-- Miniature 3/4 Lateral Views + Full Sheet Lightbox Trigger -->
             <div class="kit-mini-gallery">
-              <div class="kit-mini-thumb" data-perspective-trigger="imagenes/equipacion-3d-frontal.png"
-                data-label="PERFIL 3/4 FRONTAL">
+              <div class="kit-mini-thumb gallery-item"
+                data-title="Equipación Oficial — Perfil Frontal"
+                data-caption="Vista 3/4 frontal de la equipación oficial Biciclismo C.D.">
                 <img src="imagenes/equipacion-3d-frontal.png" alt="Vista lateral frontal equipación">
                 <span>Perfil Frontal</span>
               </div>
-              <div class="kit-mini-thumb" data-perspective-trigger="imagenes/equipacion-3d-espalda.png"
-                data-label="PERFIL 3/4 ESPALDA">
+              <div class="kit-mini-thumb gallery-item"
+                data-title="Equipación Oficial — Perfil Espalda"
+                data-caption="Vista 3/4 trasera de la equipación oficial Biciclismo C.D.">
                 <img src="imagenes/equipacion-3d-espalda.png" alt="Vista lateral trasera equipación">
                 <span>Perfil Espalda</span>
               </div>
@@ -747,9 +690,6 @@
     </div>
   </div>
 
-  <!-- Three.js 3D Engine & 3D Kit Volumetric Data -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="js/kit3d-data.js"></script>
   <!-- JavaScript Main Logic -->
   <script src="js/main.js"></script>
 </body>
